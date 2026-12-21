@@ -1,0 +1,14 @@
+/build/
+/dist/
+/payload/
+/out/
+*.zip
+*.exe
+*.dll
+*.pdb
+*.log
+*.csv
+game-path.txt
+*.lnk
+.DS_Store
+Thumbs.db
